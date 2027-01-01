@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,9 +7,21 @@
 
 <title>NIVTO Technologies | The Pulse of the Future</title>
 
-<meta name="description" content="NIVTO Technologies develops innovative software solutions for businesses.">
+<meta name="description" content="NIVTO Technologies develops intelligent software solutions for business management, point of sale and document automation.">
+
+<meta name="theme-color" content="#050809">
 
 <style>
+
+:root {
+    --cyan: #00e5e5;
+    --cyan-light: #45ffff;
+    --black: #050809;
+    --panel: #0b1316;
+    --grey: #a8b5ba;
+    --white: #f5ffff;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -20,342 +33,628 @@ html {
 }
 
 body {
-    background: #050708;
-    color: #ffffff;
-    font-family: Arial, sans-serif;
+    background: var(--black);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
 }
 
-:root {
-    --cyan: #00e5ff;
-    --dark: #050708;
-    --grey: #aab4bb;
+a {
+    text-decoration: none;
 }
+
+/* NAVIGATION */
 
 header {
+    width: 100%;
+    min-height: 95px;
+    padding: 12px 7%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 22px 8%;
-    background: #080c0e;
-    border-bottom: 1px solid #12343a;
+    justify-content: space-between;
+    background: rgba(5,8,9,.96);
+    border-bottom: 1px solid rgba(0,229,229,.25);
     position: sticky;
     top: 0;
-    z-index: 100;
+    z-index: 1000;
+    backdrop-filter: blur(15px);
 }
 
 .logo img {
-    height: 75px;
-    width: auto;
-    display: block;
+    width: 145px;
+    height: 72px;
     object-fit: contain;
-    filter: drop-shadow(0 0 8px #00e5ff);
+    filter: drop-shadow(0 0 9px rgba(0,229,229,.4));
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
 }
 
 nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 25px;
+    color: #d5e1e4;
     font-size: 14px;
+    transition: .3s;
 }
 
 nav a:hover {
     color: var(--cyan);
 }
 
+.nav-contact {
+    padding: 12px 22px;
+    border: 1px solid var(--cyan);
+    border-radius: 4px;
+    color: var(--cyan);
+}
+
+/* HERO */
+
 .hero {
-    min-height: 650px;
+    min-height: 680px;
+    padding: 90px 20px;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     text-align: center;
-    padding: 60px 20px;
+    position: relative;
     background:
-    radial-gradient(ellipse at center, #06323b 0%, #050708 65%);
+    radial-gradient(ellipse at center, #073139 0%, #071317 35%, #050809 75%);
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    border: 1px solid rgba(0,229,229,.08);
+    border-radius: 50%;
+    box-shadow: 0 0 100px rgba(0,229,229,.08);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 950px;
+}
+
+.hero-logo {
+    width: min(390px, 75vw);
+    margin-bottom: 35px;
+    filter: drop-shadow(0 0 20px rgba(0,229,229,.3));
+    animation: glow 4s ease-in-out infinite;
+}
+
+@keyframes glow {
+    0%,100% {
+        filter: drop-shadow(0 0 12px rgba(0,229,229,.25));
+    }
+    50% {
+        filter: drop-shadow(0 0 28px rgba(0,229,229,.6));
+    }
 }
 
 .hero h1 {
-    font-size: clamp(42px, 7vw, 85px);
-    letter-spacing: 5px;
-    color: white;
+    font-size: clamp(32px, 5vw, 62px);
+    letter-spacing: 3px;
+    margin-bottom: 20px;
 }
 
 .hero h1 span {
     color: var(--cyan);
-    text-shadow: 0 0 25px var(--cyan);
+    text-shadow: 0 0 20px rgba(0,229,229,.5);
 }
 
 .hero p {
     color: var(--grey);
-    font-size: 19px;
-    margin: 25px 0;
-    max-width: 650px;
-    line-height: 1.7;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 35px;
 }
 
 .button {
     display: inline-block;
-    padding: 15px 32px;
     background: var(--cyan);
-    color: #001014;
-    text-decoration: none;
+    color: #001012;
+    padding: 16px 32px;
+    font-size: 13px;
     font-weight: bold;
-    border-radius: 5px;
+    letter-spacing: 1px;
+    border-radius: 4px;
     transition: .3s;
 }
 
 .button:hover {
-    box-shadow: 0 0 25px var(--cyan);
+    background: var(--cyan-light);
+    box-shadow: 0 0 30px rgba(0,229,229,.5);
     transform: translateY(-3px);
 }
 
+/* GENERAL SECTIONS */
+
 section {
-    padding: 90px 8%;
-    text-align: center;
+    padding: 100px 8%;
 }
 
-.section-title {
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading h2 {
+    color: var(--cyan);
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.section-heading p {
+    color: var(--grey);
+    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about {
+    text-align: center;
+    background: #070b0d;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-content p {
+    color: var(--grey);
+    line-height: 2;
+    font-size: 17px;
+}
+
+/* PRODUCTS */
+
+.products {
+    background:
+    linear-gradient(180deg,#080d10,#050809);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: linear-gradient(145deg,#101b1f,#091114);
+    border: 1px solid rgba(0,229,229,.18);
+    border-radius: 9px;
+    padding: 38px 28px;
+    min-height: 300px;
+    transition: .35s;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg,transparent,var(--cyan),transparent);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--cyan);
+    box-shadow: 0 10px 35px rgba(0,229,229,.12);
+}
+
+.product-icon {
+    font-size: 34px;
+    color: var(--cyan);
+    margin-bottom: 25px;
+}
+
+.product-card h3 {
+    color: var(--cyan);
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.product-card p {
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.product-link {
+    display: inline-block;
+    color: var(--cyan);
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+/* VISION */
+
+.vision {
+    text-align: center;
+    background:
+    radial-gradient(ellipse at center,#09262c,#050809 70%);
+}
+
+.vision h2 {
     color: var(--cyan);
     font-size: 34px;
     margin-bottom: 25px;
 }
 
-.intro {
-    max-width: 850px;
+.vision p {
+    color: var(--grey);
+    max-width: 750px;
     margin: auto;
-    color: var(--grey);
-    line-height: 1.8;
-    font-size: 17px;
+    line-height: 2;
 }
 
-.products {
-    background: #080d10;
-}
-
-.product-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 25px;
-    margin-top: 50px;
-}
-
-.card {
-    background: #10191d;
-    border: 1px solid #16414a;
-    padding: 35px 25px;
-    border-radius: 10px;
-    transition: .3s;
-}
-
-.card:hover {
-    border-color: var(--cyan);
-    transform: translateY(-8px);
-    box-shadow: 0 0 20px #00e5ff25;
-}
-
-.card h3 {
-    color: var(--cyan);
-    font-size: 22px;
-    margin-bottom: 20px;
-}
-
-.card p {
-    color: var(--grey);
-    line-height: 1.7;
-    min-height: 110px;
-}
-
-.card a {
-    display: inline-block;
-    margin-top: 20px;
-    color: var(--cyan);
-    text-decoration: none;
-}
-
-.future {
-    background: radial-gradient(ellipse, #09252b, #050708 70%);
-}
+/* CONTACT */
 
 .contact {
     background: #080d10;
+    text-align: center;
 }
 
-.contact p {
+.contact-box {
+    max-width: 600px;
+    margin: auto;
+    background: #10191d;
+    border: 1px solid rgba(0,229,229,.2);
+    padding: 45px 25px;
+    border-radius: 10px;
+}
+
+.contact-box p {
+    margin: 20px 0;
     color: var(--grey);
-    margin: 15px;
 }
 
-.contact a {
+.contact-box a {
     color: var(--cyan);
-    text-decoration: none;
 }
+
+.contact-buttons {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.whatsapp {
+    background: #0d2929;
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+    padding: 15px 25px;
+    border-radius: 4px;
+}
+
+/* FOOTER */
 
 footer {
+    padding: 40px 20px;
     text-align: center;
-    padding: 30px;
     background: #030506;
-    color: #68777d;
-    border-top: 1px solid #12343a;
-    font-size: 13px;
+    border-top: 1px solid rgba(0,229,229,.2);
 }
 
-@media(max-width: 700px) {
+.footer-logo {
+    width: 110px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    color: #728187;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* MOBILE */
+
+@media(max-width: 750px) {
+
     header {
         flex-direction: column;
-        gap: 20px;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .logo img {
+        width: 125px;
+        height: 60px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
     nav a {
-        margin: 0 7px;
         font-size: 12px;
     }
 
-    section {
-        padding: 65px 6%;
+    .hero {
+        min-height: 600px;
     }
+
+    section {
+        padding: 75px 6%;
+    }
+
+    .section-heading h2,
+    .vision h2 {
+        font-size: 28px;
+    }
+
 }
+
 </style>
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
+
 <header>
-   <div class="logo">
-    <img src="nivto-logo.webp" alt="NIVTO Technologies">
-</div>
+
+    <a href="#home" class="logo">
+        <img src="nivto-logo.webp" alt="NIVTO Technologies">
+    </a>
 
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#products">Products</a>
-        <a href="#contact">Contact</a>
+        <a href="#vision">Our Vision</a>
+        <a href="#contact" class="nav-contact">Contact</a>
     </nav>
+
 </header>
 
-<div class="hero" id="home">
+<!-- HERO -->
 
-    <h1>THE FUTURE IS <span>NIVTO</span></h1>
+<section class="hero" id="home">
 
-    <p>
-        Innovative technology. Intelligent software.
-        Powerful solutions designed to move businesses forward.
-    </p>
+    <div class="hero-content">
 
-    <a href="#products" class="button">EXPLORE OUR SOFTWARE</a>
+        <img src="nivto-logo.webp"
+             class="hero-logo"
+             alt="NIVTO - The Pulse of the Future">
 
-</div>
+        <h1>THE FUTURE IS <span>NIVTO</span></h1>
 
-<section id="about">
+        <p>
+            Innovative technology. Intelligent software.
+            Powerful solutions designed to move businesses forward.
+        </p>
 
-    <h2 class="section-title">ABOUT NIVTO</h2>
+        <a href="#products" class="button">
+            EXPLORE OUR SOFTWARE
+        </a>
 
-    <p class="intro">
-        NIVTO Technologies is focused on developing innovative
-        software solutions that simplify business operations,
-        improve productivity and create new opportunities.
-
-        Our vision is to build an interconnected ecosystem of
-        intelligent technology designed for the future.
-    </p>
+    </div>
 
 </section>
 
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="section-heading">
+        <h2>ABOUT NIVTO</h2>
+    </div>
+
+    <div class="about-content">
+
+        <p>
+            NIVTO Technologies develops innovative software
+            solutions designed to simplify business operations,
+            improve productivity and create new opportunities.
+            <br><br>
+            Our vision is to build an interconnected ecosystem
+            of intelligent technology that connects businesses,
+            people and possibilities.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+
 <section class="products" id="products">
 
-    <h2 class="section-title">OUR SOFTWARE</h2>
+    <div class="section-heading">
 
-    <p class="intro">
-        Discover the NIVTO software ecosystem.
-    </p>
+        <h2>OUR SOFTWARE</h2>
+
+        <p>
+            Intelligent solutions. Practical technology.
+            One connected ecosystem.
+        </p>
+
+    </div>
 
     <div class="product-grid">
 
-        <div class="card">
+        <div class="product-card">
+
+            <div class="product-icon">◈</div>
+
             <h3>Staff Management</h3>
-            <p>
-                Intelligent workforce management, employee
-                timekeeping, attendance monitoring and
-                payslip management.
-            </p>
-            <a href="https://nivto.netlify.app" target="_blank">
-                Explore Product →
-            </a>
-        </div>
 
-        <div class="card">
-            <h3>NIVTO POS</h3>
             <p>
-                A business point-of-sale solution designed
-                to manage transactions, sales and business
-                operations.
-            </p>
-            <a href="#contact">Enquire →</a>
-        </div>
-
-        <div class="card">
-            <h3>Document Manager</h3>
-            <p>
-                Streamline document creation, business
-                correspondence and automated document
+                Manage your workforce with intelligent
+                employee management, timekeeping,
+                attendance monitoring and payslip
                 management.
             </p>
-            <a href="#contact">Enquire →</a>
+
+            <a href="https://nivto.netlify.app"
+               target="_blank"
+               rel="noopener"
+               class="product-link">
+                EXPLORE PRODUCT →
+            </a>
+
         </div>
 
-        <div class="card">
-            <h3>NIVTO Shopping</h3>
+        <div class="product-card">
+
+            <div class="product-icon">▣</div>
+
+            <h3>NIVTO POS</h3>
+
             <p>
-                Our vision for connected shopping, bringing
-                customers and participating businesses
-                together through technology.
+                A fully functional point-of-sale solution
+                designed to manage transactions,
+                sales and business operations.
             </p>
-            <a href="#contact">Learn More →</a>
+
+            <a href="#contact" class="product-link">
+                ENQUIRE →
+            </a>
+
+        </div>
+
+        <div class="product-card">
+
+            <div class="product-icon">▤</div>
+
+            <h3>Document Manager</h3>
+
+            <p>
+                Streamline document creation,
+                business correspondence and
+                automated document management.
+            </p>
+
+            <a href="#contact" class="product-link">
+                ENQUIRE →
+            </a>
+
+        </div>
+
+        <div class="product-card">
+
+            <div class="product-icon">◇</div>
+
+            <h3>NIVTO Shopping</h3>
+
+            <p>
+                Our connected shopping vision:
+                bringing customers and participating
+                businesses together through technology.
+            </p>
+
+            <a href="#contact" class="product-link">
+                LEARN MORE →
+            </a>
+
         </div>
 
     </div>
 
 </section>
 
-<section class="future">
+<!-- VISION -->
 
-    <h2 class="section-title">THE PULSE OF THE FUTURE</h2>
+<section class="vision" id="vision">
 
-    <p class="intro">
-        Technology should create possibilities, not limitations.
-        At NIVTO, we are building solutions that connect people,
-        businesses and opportunities.
+    <h2>THE PULSE OF THE FUTURE</h2>
+
+    <p>
+        Technology should create possibilities,
+        not limitations.
+
+        At NIVTO, we are building innovative
+        solutions that connect people, businesses
+        and opportunities.
     </p>
 
 </section>
+
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
 
-    <h2 class="section-title">CONTACT NIVTO</h2>
+    <div class="section-heading">
 
-    <p>Email:
-        <a href="mailto:Info.nivto@gmail.com">
-            Info.nivto@gmail.com
-        </a>
-    </p>
+        <h2>CONTACT NIVTO</h2>
 
-    <p>WhatsApp:
-        <a href="https://wa.me/27674367614">
-            +27 67 436 7614
-        </a>
-    </p>
+        <p>
+            Let's build something extraordinary together.
+        </p>
+
+    </div>
+
+    <div class="contact-box">
+
+        <p>
+            Email:
+            <a href="mailto:Info.nivto@gmail.com">
+                Info.nivto@gmail.com
+            </a>
+        </p>
+
+        <p>
+            WhatsApp:
+            <a href="https://wa.me/27674367614"
+               target="_blank"
+               rel="noopener">
+                +27 67 436 7614
+            </a>
+        </p>
+
+        <div class="contact-buttons">
+
+            <a href="https://wa.me/27674367614"
+               target="_blank"
+               rel="noopener"
+               class="whatsapp">
+                CONTACT VIA WHATSAPP
+            </a>
+
+            <a href="mailto:Info.nivto@gmail.com"
+               class="button">
+                SEND EMAIL
+            </a>
+
+        </div>
+
+    </div>
 
 </section>
 
+<!-- FOOTER -->
+
 <footer>
 
-    © 2027 NIVTO Technologies.
-    All Rights Reserved.
+    <img src="nivto-logo.webp"
+         alt="NIVTO Technologies"
+         class="footer-logo">
 
-    <br><br>
-
-    THE PULSE OF THE FUTURE.
+    <p>
+        © 2027 NIVTO Technologies. All Rights Reserved.
+        <br>
+        THE PULSE OF THE FUTURE.
+    </p>
 
 </footer>
 
 </body>
 </html>
+```
