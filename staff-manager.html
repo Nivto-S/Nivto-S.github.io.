@@ -7,6 +7,21 @@
   <title>NIVTO Staff Manager | NIVTO Technologies</title>
   <link rel="stylesheet" href="assets/css/style.css">
   <style>
+    /* Header spacing fix: keep the logo and navigation on one aligned row. */
+    .site-header > .container,
+    .site-header .container{
+      display:flex;align-items:center;justify-content:space-between;
+      gap:24px;flex-wrap:nowrap;
+    }
+    .site-header .logo{flex:0 0 auto;margin:0 18px 0 0;white-space:nowrap}
+    .site-header .site-nav{
+      display:flex;align-items:center;justify-content:flex-end;
+      flex:1 1 auto;gap:clamp(10px,1.5vw,22px);flex-wrap:wrap;
+    }
+    .site-header .site-nav a{
+      display:inline-block;margin:0;padding:8px 0;white-space:nowrap;
+    }
+    .site-header .menu-toggle{display:none}
     .sm-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin:32px 0 56px}
     .sm-shot{margin:0;background:#101719;border:1px solid rgba(0,220,220,.28);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.18)}
     .sm-shot img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#f4f6f7}
@@ -19,6 +34,11 @@
     .sm-actions a{display:inline-block;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700}
     .sm-primary{background:#00d4d4;color:#061112}
     .sm-secondary{border:1px solid #00d4d4;color:#00e0df}
+    @media(max-width:760px){
+      .site-header > .container,.site-header .container{align-items:flex-start;flex-wrap:wrap;gap:10px}
+      .site-header .site-nav{flex:1 1 100%;justify-content:flex-start;gap:8px 16px}
+      .site-header .menu-toggle{display:inline-block}
+    }
     @media(max-width:600px){.sm-gallery{grid-template-columns:1fr}.sm-shot img{aspect-ratio:auto}}
   </style>
 </head>
@@ -42,8 +62,8 @@
       <h1>NIVTO Staff Manager</h1>
       <p>Manage your workforce with desktop staff administration and attendance tools. Keep employee information, daily attendance, shift planning and payroll calculations together in one workflow.</p>
       <div class="sm-actions">
-        <a class="sm-primary" href="https://github.com/willie-barrows/nivto-staff-manager/releases/download/NIVTO_Staff_Manager_1.0.1/NIVTO.Setup.1.0.1.exe">Windows Download</a>
-        <a class="sm-secondary" href="https://github.com/willie-barrows/nivto-staff-manager/releases/download/NIVTO_Staff_Manager_1.0.1/login.apk">Android APK</a>
+        <a class="sm-primary" href="https://github.com/Nivto-S/Nivto-S.github.io./releases/download/staff-manager-v1.0.1/NIVTO.Setup.1.0.1.exe">Windows Download</a>
+        <a class="sm-secondary" href="https://github.com/Nivto-S/Nivto-S.github.io./releases/download/NivtoTimeClockAndroidApp/NIVTOTimeClock.apk">Android APK</a>
       </div>
     </section>
 
