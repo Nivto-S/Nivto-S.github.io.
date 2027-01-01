@@ -1,1 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>NIVTO Technologies | The Pulse of the Future</title>
+
+<meta name="description" content="NIVTO Technologies develops innovative software solutions for businesses.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050708;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+:root {
+    --cyan: #00e5ff;
+    --dark: #050708;
+    --grey: #aab4bb;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #080c0e;
+    border-bottom: 1px solid #12343a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    color: var(--cyan);
+    text-shadow: 0 0 15px var(--cyan);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--cyan);
+}
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background:
+    radial-gradient(ellipse at center, #06323b 0%, #050708 65%);
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 85px);
+    letter-spacing: 5px;
+    color: white;
+}
+
+.hero h1 span {
+    color: var(--cyan);
+    text-shadow: 0 0 25px var(--cyan);
+}
+
+.hero p {
+    color: var(--grey);
+    font-size: 19px;
+    margin: 25px 0;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 32px;
+    background: var(--cyan);
+    color: #001014;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.button:hover {
+    box-shadow: 0 0 25px var(--cyan);
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.section-title {
+    color: var(--cyan);
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.intro {
+    max-width: 850px;
+    margin: auto;
+    color: var(--grey);
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.products {
+    background: #080d10;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.card {
+    background: #10191d;
+    border: 1px solid #16414a;
+    padding: 35px 25px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.card:hover {
+    border-color: var(--cyan);
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #00e5ff25;
+}
+
+.card h3 {
+    color: var(--cyan);
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: var(--grey);
+    line-height: 1.7;
+    min-height: 110px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--cyan);
+    text-decoration: none;
+}
+
+.future {
+    background: radial-gradient(ellipse, #09252b, #050708 70%);
+}
+
+.contact {
+    background: #080d10;
+}
+
+.contact p {
+    color: var(--grey);
+    margin: 15px;
+}
+
+.contact a {
+    color: var(--cyan);
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #030506;
+    color: #68777d;
+    border-top: 1px solid #12343a;
+    font-size: 13px;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NIVTO</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+
+    <h1>THE FUTURE IS <span>NIVTO</span></h1>
+
+    <p>
+        Innovative technology. Intelligent software.
+        Powerful solutions designed to move businesses forward.
+    </p>
+
+    <a href="#products" class="button">EXPLORE OUR SOFTWARE</a>
+
+</div>
+
+<section id="about">
+
+    <h2 class="section-title">ABOUT NIVTO</h2>
+
+    <p class="intro">
+        NIVTO Technologies is focused on developing innovative
+        software solutions that simplify business operations,
+        improve productivity and create new opportunities.
+
+        Our vision is to build an interconnected ecosystem of
+        intelligent technology designed for the future.
+    </p>
+
+</section>
+
+<section class="products" id="products">
+
+    <h2 class="section-title">OUR SOFTWARE</h2>
+
+    <p class="intro">
+        Discover the NIVTO software ecosystem.
+    </p>
+
+    <div class="product-grid">
+
+        <div class="card">
+            <h3>Staff Management</h3>
+            <p>
+                Intelligent workforce management, employee
+                timekeeping, attendance monitoring and
+                payslip management.
+            </p>
+            <a href="https://nivto.netlify.app" target="_blank">
+                Explore Product →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>NIVTO POS</h3>
+            <p>
+                A business point-of-sale solution designed
+                to manage transactions, sales and business
+                operations.
+            </p>
+            <a href="#contact">Enquire →</a>
+        </div>
+
+        <div class="card">
+            <h3>Document Manager</h3>
+            <p>
+                Streamline document creation, business
+                correspondence and automated document
+                management.
+            </p>
+            <a href="#contact">Enquire →</a>
+        </div>
+
+        <div class="card">
+            <h3>NIVTO Shopping</h3>
+            <p>
+                Our vision for connected shopping, bringing
+                customers and participating businesses
+                together through technology.
+            </p>
+            <a href="#contact">Learn More →</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="future">
+
+    <h2 class="section-title">THE PULSE OF THE FUTURE</h2>
+
+    <p class="intro">
+        Technology should create possibilities, not limitations.
+        At NIVTO, we are building solutions that connect people,
+        businesses and opportunities.
+    </p>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">CONTACT NIVTO</h2>
+
+    <p>Email:
+        <a href="mailto:Info.nivto@gmail.com">
+            Info.nivto@gmail.com
+        </a>
+    </p>
+
+    <p>WhatsApp:
+        <a href="https://wa.me/27674367614">
+            +27 67 436 7614
+        </a>
+    </p>
+
+</section>
+
+<footer>
+
+    © 2027 NIVTO Technologies.
+    All Rights Reserved.
+
+    <br><br>
+
+    THE PULSE OF THE FUTURE.
+
+</footer>
+
+</body>
+</html>
