@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore NIVTO Staff Manager workforce management, attendance tracking and payroll tools.">
+  <title>NIVTO Staff Manager | NIVTO Technologies</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* Header spacing fix: keep the logo and navigation on one aligned row. */
+    .site-header > .container,
+    .site-header .container{
+      display:flex;align-items:center;justify-content:space-between;
+      gap:24px;flex-wrap:nowrap;
+    }
+    .site-header .logo{flex:0 0 auto;margin:0 18px 0 0;white-space:nowrap}
+    .site-header .site-nav{
+      display:flex;align-items:center;justify-content:flex-end;
+      flex:1 1 auto;gap:clamp(10px,1.5vw,22px);flex-wrap:wrap;
+    }
+    .site-header .site-nav a{
+      display:inline-block;margin:0;padding:8px 0;white-space:nowrap;
+    }
+    .site-header .menu-toggle{display:none}
+    .sm-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin:32px 0 56px}
+    .sm-shot{margin:0;background:#101719;border:1px solid rgba(0,220,220,.28);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+    .sm-shot img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#f4f6f7}
+    .sm-shot figcaption{padding:17px 19px;color:#eafafa}
+    .sm-shot h3{margin:0 0 7px;color:#28e0df}
+    .sm-shot p{margin:0;line-height:1.55}
+    .sm-intro{max-width:850px}
+    .sm-label{color:#28e0df;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .sm-actions{display:flex;flex-wrap:wrap;gap:14px;margin:24px 0}
+    .sm-actions a{display:inline-block;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700}
+    .sm-primary{background:#00d4d4;color:#061112}
+    .sm-secondary{border:1px solid #00d4d4;color:#00e0df}
+    @media(max-width:760px){
+      .site-header > .container,.site-header .container{align-items:flex-start;flex-wrap:wrap;gap:10px}
+      .site-header .site-nav{flex:1 1 100%;justify-content:flex-start;gap:8px 16px}
+      .site-header .menu-toggle{display:inline-block}
+    }
+    @media(max-width:600px){.sm-gallery{grid-template-columns:1fr}.sm-shot img{aspect-ratio:auto}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">NIVTO</a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">MENU</button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a><a href="index.html#about">About</a>
+        <a href="index.html#products">Products</a><a href="staff-manager.html">Staff Manager</a>
+        <a href="pos.html">POS</a><a href="document-manager.html">Document Manager</a>
+        <a href="shopping.html">Shopping</a><a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero sm-intro">
+      <p class="sm-label">NIVTO SOFTWARE · WORKFORCE</p>
+      <h1>NIVTO Staff Manager</h1>
+      <p>Manage your workforce with desktop staff administration and attendance tools. Keep employee information, daily attendance, shift planning and payroll calculations together in one workflow.</p>
+      <div class="sm-actions">
+        <a class="sm-primary" href="https://github.com/willie-barrows/nivto-staff-manager/releases/download/NIVTO_Staff_Manager_1.0.1/NIVTO.Setup.1.0.1.exe">Windows Download</a>
+        <a class="sm-secondary" href="https://github.com/willie-barrows/nivto-staff-manager/releases/download/NIVTO_Staff_Manager_1.0.1/login.apk">Android APK</a>
+      </div>
+    </section>
+
+    <section>
+      <p class="sm-label">INSIDE THE APPLICATION</p>
+      <h2>See NIVTO Staff Manager in action</h2>
+      <p>These are screenshots from the actual NIVTO Staff Management application.</p>
+      <div class="sm-gallery">
+        <figure class="sm-shot">
+          <img src="assets/images/staff-manager/dashboard.webp" alt="NIVTO Staff Management dashboard showing staff management, attendance tracking, shift scheduler, payout calculator, leave management and settings" loading="lazy">
+          <figcaption><h3>Workforce dashboard</h3><p>Access the main staff-management tools from one dashboard.</p></figcaption>
+        </figure>
+        <figure class="sm-shot">
+          <img src="assets/images/staff-manager/employee-management.webp" alt="NIVTO Staff Management add new employee form" loading="lazy">
+          <figcaption><h3>Employee records</h3><p>Add employee details, positions, rates and employment status.</p></figcaption>
+        </figure>
+        <figure class="sm-shot">
+          <img src="assets/images/staff-manager/attendance-tracking.webp" alt="NIVTO Staff Management attendance recording form" loading="lazy">
+          <figcaption><h3>Attendance tracking</h3><p>Record employee hours, break time and attendance information.</p></figcaption>
+        </figure>
+        <figure class="sm-shot">
+          <img src="assets/images/staff-manager/payroll-calculator.webp" alt="NIVTO Staff Management payout calculator showing payroll period, gross pay, deductions and net pay summary" loading="lazy">
+          <figcaption><h3>Payroll calculations</h3><p>Calculate payout summaries and review employee payroll figures.</p></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <p class="sm-label">WORKFORCE TOOLS</p>
+      <h2>Practical tools for day-to-day workforce administration</h2>
+      <div class="features-grid">
+        <article><h3>Staff records</h3><p>Maintain employee profiles, positions, rates and employment details.</p></article>
+        <article><h3>Time &amp; attendance</h3><p>Record and review employee attendance and hours worked.</p></article>
+        <article><h3>Shift scheduling</h3><p>Plan and manage employee shifts.</p></article>
+        <article><h3>Payroll calculations</h3><p>Calculate gross pay, deductions and net pay using recorded hours and rates.</p></article>
+        <article><h3>Reports</h3><p>Review payroll information and open PDF payout reports.</p></article>
+        <article><h3>Leave management</h3><p>Manage employee leave information and related workflows.</p></article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Interested in NIVTO Staff Manager?</h2>
+      <p>Contact NIVTO for product information, availability and current pricing.</p>
+      <div class="sm-actions">
+        <a class="sm-primary" href="https://wa.me/27674367614">Ask on WhatsApp</a>
+        <a class="sm-secondary" href="mailto:Info.nivto@gmail.com">Email NIVTO</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>© 2027 NIVTO Technologies. All rights reserved. · THE PULSE OF THE FUTURE.</p></div>
+  </footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
